@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\isadora.apaixao\\Documents\\NavegacaoTelas\\NavegacaoEntreTelas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D6992016-A979-431F-869C-C3272513F29F}|NavegacaoEntreTelas\\NavegacaoEntreTelas.csproj|c:\\users\\isadora.apaixao\\documents\\navegacaotelas\\navegacaoentretelas\\navegacaoentretelas\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D6992016-A979-431F-869C-C3272513F29F}|NavegacaoEntreTelas\\NavegacaoEntreTelas.csproj|solutionrelative:navegacaoentretelas\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6992016-A979-431F-869C-C3272513F29F}|NavegacaoEntreTelas\\NavegacaoEntreTelas.csproj|c:\\users\\isadora.apaixao\\documents\\navegacaotelas\\navegacaoentretelas\\navegacaoentretelas\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D6992016-A979-431F-869C-C3272513F29F}|NavegacaoEntreTelas\\NavegacaoEntreTelas.csproj|solutionrelative:navegacaoentretelas\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6992016-A979-431F-869C-C3272513F29F}|NavegacaoEntreTelas\\NavegacaoEntreTelas.csproj|c:\\users\\isadora.apaixao\\documents\\navegacaotelas\\navegacaoentretelas\\navegacaoentretelas\\cadastro.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D6992016-A979-431F-869C-C3272513F29F}|NavegacaoEntreTelas\\NavegacaoEntreTelas.csproj|solutionrelative:navegacaoentretelas\\cadastro.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6992016-A979-431F-869C-C3272513F29F}|NavegacaoEntreTelas\\NavegacaoEntreTelas.csproj|c:\\users\\isadora.apaixao\\documents\\navegacaotelas\\navegacaoentretelas\\navegacaoentretelas\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D6992016-A979-431F-869C-C3272513F29F}|NavegacaoEntreTelas\\NavegacaoEntreTelas.csproj|solutionrelative:navegacaoentretelas\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\isadora.apaixao\\Documents\\NavegacaoTelas\\NavegacaoEntreTelas\\NavegacaoEntreTelas\\AppShell.xaml",
+              "RelativeDocumentMoniker": "NavegacaoEntreTelas\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\isadora.apaixao\\Documents\\NavegacaoTelas\\NavegacaoEntreTelas\\NavegacaoEntreTelas\\AppShell.xaml",
+              "RelativeToolTip": "NavegacaoEntreTelas\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-30T00:40:17.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "C:\\Users\\isadora.apaixao\\Documents\\NavegacaoTelas\\NavegacaoEntreTelas\\NavegacaoEntreTelas\\HomePage.xaml",
+              "RelativeDocumentMoniker": "NavegacaoEntreTelas\\HomePage.xaml",
+              "ToolTip": "C:\\Users\\isadora.apaixao\\Documents\\NavegacaoTelas\\NavegacaoEntreTelas\\NavegacaoEntreTelas\\HomePage.xaml",
+              "RelativeToolTip": "NavegacaoEntreTelas\\HomePage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-30T00:38:58.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cadastro.xaml",
+              "DocumentMoniker": "C:\\Users\\isadora.apaixao\\Documents\\NavegacaoTelas\\NavegacaoEntreTelas\\NavegacaoEntreTelas\\Cadastro.xaml",
+              "RelativeDocumentMoniker": "NavegacaoEntreTelas\\Cadastro.xaml",
+              "ToolTip": "C:\\Users\\isadora.apaixao\\Documents\\NavegacaoTelas\\NavegacaoEntreTelas\\NavegacaoEntreTelas\\Cadastro.xaml",
+              "RelativeToolTip": "NavegacaoEntreTelas\\Cadastro.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-30T00:38:35.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\isadora.apaixao\\Documents\\NavegacaoTelas\\NavegacaoEntreTelas\\NavegacaoEntreTelas\\MainPage.xaml",
+              "RelativeDocumentMoniker": "NavegacaoEntreTelas\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\isadora.apaixao\\Documents\\NavegacaoTelas\\NavegacaoEntreTelas\\NavegacaoEntreTelas\\MainPage.xaml",
+              "RelativeToolTip": "NavegacaoEntreTelas\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-30T00:38:20.035Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
